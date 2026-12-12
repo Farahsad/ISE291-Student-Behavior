@@ -1,16 +1,29 @@
-# ISE291-Student-Behavior
 # Student Behavior Profiles
 
-## Objective
-Our team explored whether university students could be grouped by similarities
-in their academic habits and daily behavior.
+## Project Objective
+This project aims to identify different student behavior profiles based on academic habits, family environment, and daily activities using unsupervised learning techniques.
+
+## Dataset
+The original dataset contains 351 university student responses and 53 attributes. Ten relevant attributes were selected for the analysis, resulting in 344 observations after data cleaning.
 
 ## Methodology
-We used student behavior data to compare clustering results. We evaluated
-the groups using the Silhouette score and the Davies–Bouldin index.
+- Data cleaning and handling missing values.
+- Outlier detection using the IQR method.
+- Ordinal encoding and feature scaling.
+- Exploratory Data Analysis (EDA).
+- K-means and hierarchical clustering.
+- Cluster evaluation using Silhouette Score and Davies–Bouldin Index.
+- Principal Component Analysis (PCA) for visualization.
 
 ## Key Findings
-The selected K-means model grouped 344 students into two clusters of 178 and
-166 students. Its Silhouette score was 0.372 and its Davies–Bouldin index was
-1.163. The positive Silhouette score suggests that students were generally
-closer to their own cluster, although the two profiles still overlapped.
+K-means with two clusters provided the selected solution.
+
+- Cluster 1: 178 students
+- Cluster 2: 166 students
+- Silhouette Score: 0.372
+- Davies–Bouldin Index: 1.163
+
+The results indicate two distinguishable student behavior profiles, although some overlap exists between the groups.
+
+## Limitations
+The dataset is based on self-reported responses from a single university, which limits the generalizability of the findings.
